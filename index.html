@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aimbot Settings Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">⊕</div>
+                <span>Aimbot</span>
+            </div>
+
+            <nav class="nav-menu">
+                <button class="nav-item active" data-section="aimbot">
+                    <span class="nav-icon">👁️</span>
+                    <span class="nav-label">Aimbot</span>
+                </button>
+                <button class="nav-item" data-section="visuals">
+                    <span class="nav-icon">👁️</span>
+                    <span class="nav-label">Visuals</span>
+                </button>
+                <button class="nav-item" data-section="misc">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Misc</span>
+                </button>
+                <button class="nav-item" data-section="settings">
+                    <span class="nav-icon">⚙️</span>
+                    <span class="nav-label">Settings</span>
+                </button>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content">
+            <!-- AIMBOT Section -->
+            <section id="aimbot" class="section active">
+                <header class="section-header">
+                    <span class="header-icon">🎯</span>
+                    <h1>AIMBOT</h1>
+                    <p>Automatically aim at enemies.</p>
+                </header>
+
+                <div class="settings-group">
+                    <div class="setting-item checkbox-item">
+                        <input type="checkbox" id="master-switch" checked>
+                        <label for="master-switch">Master switch</label>
+                    </div>
+
+                    <div class="setting-item">
+                        <label>Aiming method</label>
+                        <select>
+                            <option>Silent aimbot</option>
+                            <option>Smooth aimbot</option>
+                            <option>Direct aimbot</option>
+                        </select>
+                    </div>
+
+                    <div class="setting-item checkbox-item">
+                        <input type="checkbox" id="show-fov" checked>
+                        <label for="show-fov">Show FOV circle</label>
+                        <span class="toggle-indicator">ON</span>
+                    </div>
+
+                    <div class="setting-item">
+                        <label>Ignore types</label>
+                        <select>
+                            <option>Invisible, Knocked</option>
+                            <option>Invisible only</option>
+                            <option>Knocked only</option>
+                            <option>None</option>
+                        </select>
+                    </div>
+
+                    <div class="setting-item">
+                        <label>Hitbox</label>
+                        <select>
+                            <option>Head</option>
+                            <option>Body</option>
+                            <option>Legs</option>
+                            <option>Closest</option>
+                        </select>
+                    </div>
+
+                    <div class="setting-item">
+                        <label>Target priority</label>
+                        <select>
+                            <option>Closest to crosshair</option>
+                            <option>Closest to player</option>
+                            <option>Farthest from player</option>
+                            <option>Lowest health</option>
+                        </select>
+                    </div>
+
+                    <div class="setting-item slider-item">
+                        <div class="slider-header">
+                            <label>FOV</label>
+                            <span class="slider-value">360.0°</span>
+                        </div>
+                        <input type="range" min="0" max="360" value="360" class="slider">
+                    </div>
+
+                    <div class="setting-item slider-item">
+                        <div class="slider-header">
+                            <label>Max distance</label>
+                            <span class="slider-value">100.0m</span>
+                        </div>
+                        <input type="range" min="0" max="500" value="100" class="slider">
+                    </div>
+
+                    <div class="setting-item slider-item">
+                        <div class="slider-header">
+                            <label>Hit chance</label>
+                            <span class="slider-value">100%</span>
+                        </div>
+                        <input type="range" min="0" max="100" value="100" class="slider">
+                    </div>
+                </div>
+            </section>
+
+            <!-- VISUALS Section -->
+            <section id="visuals" class="section">
+                <header class="section-header">
+                    <span class="header-icon">👁️</span>
+                    <h1>VISUALS</h1>
+                    <p>Visual improvements.</p>
+                </header>
+
+                <div class="settings-group">
+                    <div class="setting-item checkbox-item">
+                        <input type="checkbox" id="enemy-esp" checked>
+                        <label for="enemy-esp">Enemy ESP</label>
+                    </div>
+
+                    <div class="setting-item checkbox-item">
+                        <input type="checkbox" id="line" checked>
+                        <label for="line">Line</label>
+                    </div>
+
+                    <div class="setting-item">
+                        <label style="color: #888;">Line fire material</label>
+                    </div>
+
+                    <div class="setting-item checkbox-item">
+                        <input type="checkbox" id="box" checked>
+                        <label for="box">Box</label>
+                    </div>
+
+                    <div class="setting-item checkbox-item">
+                        <input type="checkbox" id="health" checked>
+                        <label for="health">Health</label>
+                    </div>
+
+                    <div class="setting-item checkbox-item">
+                        <input type="checkbox" id="nickname" checked>
+                        <label for="nickname">Nickname</label>
+                    </div>
+
+                    <div class="setting-item">
+                        <label style="color: #888;">Distance</label>
+                    </div>
+
+                    <div class="setting-item checkbox-item">
+                        <input type="checkbox" id="skeleton" checked>
+                        <label for="skeleton">Skeleton</label>
+                    </div>
+
+                    <div class="setting-item slider-item">
+                        <div class="slider-header">
+                            <label>Skeleton bone thickness</label>
+                            <span class="slider-value orange">1.5</span>
+                        </div>
+                        <input type="range" min="0.1" max="5" value="1.5" step="0.1" class="slider">
+                    </div>
+
+                    <div class="setting-item checkbox-item">
+                        <input type="checkbox" id="nearby-enemies" checked>
+                        <label for="nearby-enemies">Nearby enemies count</label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- MISC Section -->
+            <section id="misc" class="section">
+                <header class="section-header">
+                    <span class="header-icon">📋</span>
+                    <h1>MISC</h1>
+                    <p>Game enhancements.</p>
+                </header>
+
+                <div class="settings-group">
+                    <div class="warning-message">
+                        ⚠️ These features are only for fun and may be unsafe. Use them at your own risk!
+                    </div>
+
+                    <div class="setting-item">
+                        <label style="color: #888;">No fog</label>
+                    </div>
+
+                    <div class="setting-item">
+                        <label style="color: #888;">No weapon spread</label>
+                    </div>
+
+                    <div class="setting-item">
+                        <label style="color: #888;">Instant loot</label>
+                    </div>
+
+                    <div class="setting-item">
+                        <label style="color: #888;">Inverted IceWall rotation</label>
+                    </div>
+
+                    <div class="setting-item">
+                        <label style="color: #888;">Aspect ratio</label>
+                    </div>
+
+                    <div class="setting-item">
+                        <label style="color: #888;">Auto-fire</label>
+                    </div>
+
+                    <div class="setting-item">
+                        <label style="color: #888;">FPS unlocker</label>
+                    </div>
+
+                    <div class="setting-item">
+                        <label style="color: #888;">Spinbot</label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SETTINGS Section -->
+            <section id="settings" class="section">
+                <header class="section-header">
+                    <span class="header-icon">⚙️</span>
+                    <h1>SETTINGS</h1>
+                    <p>Configure options.</p>
+                </header>
+
+                <div class="settings-group">
+                    <div class="setting-item info-box">
+                        <p>1.62 (5222e1ddbfc09964) (12761) 7fffbbbbffffff) (0|0|0|0|0|0|0)</p>
+                        <p>[Last Heartbeat Result</p>
+                    </div>
+
+                    <div class="setting-item">
+                        <label>Accent color</label>
+                        <div class="color-picker">
+                            <span class="color-box"></span>
+                        </div>
+                    </div>
+
+                    <div class="setting-item info-text">
+                        <p>Subscription time left: <span class="orange">18 days, 12 hours, 1 minutes, 25 seconds</span></p>
+                    </div>
+
+                    <div class="setting-item info-text">
+                        <p>Build at <span class="orange">Jan 20 2026 22:05:22 - 1.7.1</span> for game version <span class="orange">1.120.X</span></p>
+                    </div>
+
+                    <div class="setting-item">
+                        <label>Language</label>
+                        <select>
+                            <option>English</option>
+                            <option>Tiếng Việt</option>
+                            <option>中文</option>
+                        </select>
+                    </div>
+
+                    <button class="btn btn-primary">Enable silent mode</button>
+                    <button class="btn btn-primary">Save settings</button>
+                    <button class="btn btn-primary">Load settings</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
